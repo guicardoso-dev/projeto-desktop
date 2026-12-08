@@ -15,5 +15,5 @@ Para voltar aos dados iniciais, apague o arquivo `biblioteca.db`.
 
 ## Vídeo
 
-[COLE AQUI O LINK DO YOUTUBE](https://www.youtube.com/watch?v=y_YB1oiLwoc)
+[Link do vídeo no youtube](https://www.youtube.com/watch?v=y_YB1oiLwoc)
 
